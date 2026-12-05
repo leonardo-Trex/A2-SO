@@ -123,8 +123,10 @@ O relatório completo dos experimentos (com capa, arquitetura, instruções de e
 
 - **Instituição:** Universidade Estadual do Tocantins (UNITINS)
 - **Disciplina:** Sistemas Operacionais — 4º Período
-- **Professor(a):** _Nome do(a) Professor(a)_
+- **Professor(a):** Napoleão
 - **Integrantes:**
-  - _Integrante 1_
-  - _Integrante 2_
-  - _Integrante 3_
+  - Leonardo Soares da Mota
+  - Samuel Araujo De Almeida
+  - João Bosco Neto Justo Vaz
+  - Ryan Rodrigues Nascimento
+  - Gustavo Da Silva Oliveira
